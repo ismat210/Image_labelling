@@ -1,0 +1,11 @@
+image_name,bbox_x,bbox_y,x_max,y_max,label_name
+cat.1.jpg,49,32,212,279,cat
+cat.11.jpg,182,11,370,390,cat
+cat.12.jpg,80,18,172,197,cat
+cat.14.jpg,78,13,307,228,cat
+cat.2.jpg,29,19,237,300,cat
+cat.28.jpg,51,42,273,215,cat
+cat.3.jpg,5,15,356,235,cat
+cat.33.jpg,180,92,357,371,cat
+cat.4.jpg,89,34,436,243,cat
+cat.43.jpg,124,172,263,458,cat
